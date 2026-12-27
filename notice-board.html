@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notice Board - +2 Jaggu Lal Mehta High School</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- Styles for the new marquee notice board --- */
+        .notice-board-container {
+            height: 350px; /* Sets a fixed height for the scrolling area */
+            border: 2px solid #004a99; /* Matches the header color */
+            border-radius: 8px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            overflow: hidden; /* Hides anything that goes outside the container */
+        }
+
+        .notice-board-container marquee {
+            height: 100%; /* Makes the marquee fill the container */
+        }
+
+        /* Styling for each notice inside the marquee */
+        .notice-item {
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+            border-bottom: 1px dashed #cccccc; /* Replaces the old <hr> tag */
+        }
+        
+        .notice-item:last-child {
+            border-bottom: none; /* Removes the border from the last item */
+        }
+
+        .notice-item h3 {
+            color: #004a99;
+            margin-top: 0;
+            font-size: 1.2em;
+        }
+        
+        .notice-item p {
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>+2 Jaggu Lal Mehta High School <span>Kujapi, Gaya</span></h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="news.html">News & Events</a></li>
+                <li><a href="notice-board.html" class="active">Notice Board</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2 class="page-header">Notice Board</h2>
+        <p><strong>[PLEASE EDIT THIS SECTION]</strong> All important notices and announcements are listed below. Hover over the board to pause the scrolling.</p>
+        
+        <div class="notice-board-container">
+            <marquee behavior="scroll" direction="up" scrollamount="3" onmouseover="this.stop();" onmouseout="this.start();">
+                
+                <!-- Notice 1 -->
+                <div class="notice-item">
+                    <h3>Class 12 (Inter) Admit Card Distribution</h3>
+                    <p><strong>Date: 22-Jan-2025</strong><br>
+                    All students of Class 12 are hereby informed that their final admit cards for the BSEB Inter Exam 2025 will be distributed on 25-Jan-2025 in the school office from 10:00 AM to 2:00 PM. Students must bring their registration slip.</p>
+                </div>
+                
+                <!-- Notice 2 -->
+                <div class="notice-item">
+                    <h3>School Closure Notice for Republic Day</h3>
+                    <p><strong>Date: 20-Jan-2025</strong><br>
+                    The school will remain closed on 26-Jan-2025 on account of Republic Day. Regular classes will resume on 27-Jan-2025.</p>
+                </div>
+
+                <!-- Notice 3 -->
+                <div class="notice-item">
+                    <h3>Parent-Teacher Meeting</h3>
+                    <p><strong>Date: 15-Jan-2025</strong><br>
+                    A parent-teacher meeting for students of Class 9 and 10 will be held on 29-Jan-2025 from 10:00 AM to 1:00 PM to discuss the half-yearly exam results.</p>
+                </div>
+
+                <!-- Notice 4 (Example) -->
+                <div class="notice-item">
+                    <h3>Annual Sports Day Registration</h3>
+                    <p><strong>Date: 10-Jan-2025</strong><br>
+                    Students who wish to participate in the Annual Sports Day events must register their names with the sports teacher by 20-Jan-2025.</p>
+                </div>
+                
+                 <!-- Notice 5 (Example) -->
+                <div class="notice-item">
+                    <h3>Winter Vacation Homework Submission</h3>
+                    <p><strong>Date: 02-Jan-2025</strong><br>
+                    All students must submit their winter vacation homework to their respective subject teachers by 10-Jan-2025.</p>
+                </div>
+
+            </marquee>
+        </div>
+
+    </div>
+    <footer>
+        <p>&copy; 2025 +2 Jaggu Lal Mehta High School, Kujapi. All Rights Reserved.</p>
+        <p>If anyone wants to more infomation about website then contact with </p>
+        <p>Web Developer : Vikash Kumar</p> 
+         <img src="vikashsinghyadav.jpg" alt=""> 
+        <p>E-mail Id : vky14032005@gmail.com</p>
+        Contact no. :+919661758011    
+    </footer>
+
+</body>
+</html>
